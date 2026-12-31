@@ -1,0 +1,82 @@
+{
+  "keystream_a": "JLJODEGKUKKKL",
+  "keystream_b": "OCGGBGOKTRU",
+  "ioc": {
+    "value": 0.07971,
+    "p_10k": 0.0042
+  },
+  "mean_circular_step": {
+    "value": 4.5455,
+    "p_10k": 0.0081
+  },
+  "min_circular_arc": {
+    "value": 19,
+    "p_10k": 0.0346
+  },
+  "best_period_ratio": {
+    "value": 0.3,
+    "p_10k": 0.4329
+  },
+  "top_periods": [
+    {
+      "L": 26,
+      "conflicts": 1,
+      "constrained": 1,
+      "match_ratio": 0.0
+    },
+    {
+      "L": 30,
+      "conflicts": 1,
+      "constrained": 1,
+      "match_ratio": 0.0
+    },
+    {
+      "L": 52,
+      "conflicts": 1,
+      "constrained": 1,
+      "match_ratio": 0.0
+    },
+    {
+      "L": 31,
+      "conflicts": 2,
+      "constrained": 2,
+      "match_ratio": 0.0
+    },
+    {
+      "L": 51,
+      "conflicts": 2,
+      "constrained": 2,
+      "match_ratio": 0.0
+    },
+    {
+      "L": 25,
+      "conflicts": 3,
+      "constrained": 3,
+      "match_ratio": 0.0
+    },
+    {
+      "L": 32,
+      "conflicts": 3,
+      "constrained": 3,
+      "match_ratio": 0.0
+    },
+    {
+      "L": 50,
+      "conflicts": 3,
+      "constrained": 3,
+      "match_ratio": 0.0
+    },
+    {
+      "L": 33,
+      "conflicts": 4,
+      "constrained": 4,
+      "match_ratio": 0.0
+    },
+    {
+      "L": 49,
+      "conflicts": 4,
+      "constrained": 4,
+      "match_ratio": 0.0
+    }
+  ]
+}

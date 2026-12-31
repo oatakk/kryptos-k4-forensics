@@ -1,0 +1,11 @@
+{
+  "code_sanity_round_trip_passed": true,
+  "tested_effective_configs": 31200000,
+  "k4_max_cribs_in_mod10_arc": 16,
+  "negative_control_20_shuffled": {
+    "hits": 0,
+    "max_cribs_in_mod10_arc": 19,
+    "mean_max_in_arc": 15.5
+  },
+  "hits": []
+}

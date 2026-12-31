@@ -1,0 +1,7 @@
+{
+  "code_sanity_round_trip_passed": true,
+  "routes_92_count": 18,
+  "tested_configs": 1992,
+  "negative_control_20_shuffled_hits": 0,
+  "hits": []
+}

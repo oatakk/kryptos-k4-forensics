@@ -1,0 +1,28 @@
+{
+  "observed": {
+    "unique": 12,
+    "max_freq": 5,
+    "top2_sum": 9,
+    "max_run": 3,
+    "lag1": 3,
+    "lag2": 4
+  },
+  "p_single_100k": {
+    "unique": 0.01466,
+    "max_freq": 0.05007,
+    "top2_sum": 0.0101,
+    "max_run": 0.02763,
+    "lag1": 0.04977,
+    "lag2": 0.00652,
+    "joint_u12_run3_top2_9": 0.00045
+  },
+  "p_4table_25k": {
+    "unique": 0.0574,
+    "max_freq": 0.17844,
+    "top2_sum": 0.0402,
+    "max_run": 0.1088,
+    "lag1": 0.18988,
+    "lag2": 0.02564,
+    "joint_u12_run3_top2_9": 0.00172
+  }
+}

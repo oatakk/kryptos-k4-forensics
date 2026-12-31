@@ -1,0 +1,14 @@
+{
+  "code_sanity_round_trip_passed": true,
+  "tested_configs": {
+    "nl_quad_effective": 1216800,
+    "nl_ct_switch": 32400,
+    "total": 1249200
+  },
+  "negative_control_20_shuffled": {
+    "nl_quad_hits": 0,
+    "nl_ct_switch_hits": 0
+  },
+  "nl_quad_hits": [],
+  "nl_ct_switch_hits": []
+}

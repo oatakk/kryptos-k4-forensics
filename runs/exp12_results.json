@@ -1,0 +1,18 @@
+{
+  "code_sanity_round_trip_passed": true,
+  "tested_configs": 21008,
+  "negative_control_20_shuffled": {
+    "exact_hits": 0,
+    "max_partial_match": 8,
+    "mean_best_partial_match": 6.45
+  },
+  "best_observed": {
+    "source": "K123_PT_rev",
+    "offset": 91,
+    "a_pt": "KRYPTOS",
+    "a_ct": "KRYPTOS",
+    "mode": "vigenere",
+    "matches": 6
+  },
+  "exact_hits": []
+}

@@ -1,0 +1,17 @@
+{
+  "code_sanity_round_trip_passed": true,
+  "tested_configs": 10816,
+  "negative_control_10_shuffled": {
+    "exact_hits": 0,
+    "max_partial_match": 6,
+    "mean_best_partial_match": 4.7
+  },
+  "best_observed": {
+    "left_alph": "STD",
+    "right_alph": "PALIMPSEST",
+    "left_rot": 0,
+    "right_rot": 5,
+    "matches": 4
+  },
+  "exact_hits": []
+}

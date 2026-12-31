@@ -1,0 +1,20 @@
+{
+  "round_trip_passed": true,
+  "tested_configs": 1430,
+  "negative_control_200": {
+    "mean_match": 0.885,
+    "max_match": 4
+  },
+  "best_observed": {
+    "keyword": "STD",
+    "pad_start": false,
+    "period": 21,
+    "trans_rule": "col_7",
+    "order": "trans_inner",
+    "crib_a_match": 3,
+    "crib_b_match": 1,
+    "total_match": 4,
+    "has_pad_in_pt": true
+  },
+  "candidates": []
+}

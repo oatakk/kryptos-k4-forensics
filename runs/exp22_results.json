@@ -1,0 +1,6 @@
+{
+  "code_sanity_passed": true,
+  "tested_configs": 373040,
+  "negative_control_20_shuffled_hits": 0,
+  "hits": []
+}

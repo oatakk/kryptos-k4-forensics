@@ -1,0 +1,7 @@
+{
+  "code_sanity_round_trip_passed": true,
+  "unique_permutations": 324,
+  "tested_configs": 14256,
+  "negative_control_20_shuffled_hits": 0,
+  "hits": []
+}

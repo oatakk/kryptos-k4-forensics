@@ -1,0 +1,340 @@
+{
+  "project": "Kryptos K4 bounded experiments",
+  "version": 1,
+  "cribs": {
+    "east_northeast": {
+      "start_zero_based": 21,
+      "text": "EASTNORTHEAST"
+    },
+    "berlin_clock": {
+      "start_zero_based": 63,
+      "text": "BERLINCLOCK"
+    }
+  },
+  "experiments": [
+    {
+      "id": "exp01",
+      "status": "eliminated",
+      "script": "exp01_w_mask_7_21.py",
+      "result": "runs/exp01_results.json",
+      "summary": "W-neighbour and periodic masks either delete known crib positions or produce no consistent short-period Vigenere/Beaufort holdout candidate.",
+      "hits": 0
+    },
+    {
+      "id": "exp02",
+      "status": "eliminated",
+      "script": "exp02_w_segment_boundary.py",
+      "result": "runs/exp02_results.json",
+      "summary": "Key-pointer reset, progressive segment shift, and segment-internal transposition plus global substitution produced no crib-consistent candidates.",
+      "tested_configs": {
+        "v1": 48,
+        "v2": 2400,
+        "v3": 288
+      },
+      "hits": {
+        "v1": 0,
+        "v2": 0,
+        "v3": 0
+      },
+      "round_trip_tests": "passed"
+    },
+    {
+      "id": "exp03",
+      "status": "eliminated",
+      "script": "exp03_fractionated_trifid.py",
+      "result": "runs/exp03_results.json",
+      "summary": "Constrained 3x3x3 Trifid with five historical keyword cubes, two pad placements, eleven periods, bounded transpositions, and both layer orders produced no candidate above the shuffled-control ceiling.",
+      "tested_configs": 1430,
+      "negative_control": {
+        "samples": 200,
+        "mean_match": 0.885,
+        "max_match": 4
+      },
+      "best_observed": {
+        "total_match": 4,
+        "crib_a_match": 3,
+        "crib_b_match": 1
+      },
+      "candidates": 0,
+      "round_trip_tests": "passed",
+      "note": "The supplied sample fixture was corrected to exactly 97 characters by truncating the synthetic unit-test plaintext; K4 search inputs were unchanged."
+    },
+    {
+      "id": "exp04",
+      "status": "eliminated",
+      "script": "exp04_null_rect_trans_sub.py",
+      "result": "runs/exp04_results.json",
+      "summary": "Boundary/null trimming (97, 96, and 92 character forms) combined with bounded columnar, reverse, and snake transpositions and two substitution-layer orders produced no crib-consistent holdout candidate.",
+      "tested_configs": 6048,
+      "hits": 0,
+      "round_trip_tests": "passed"
+    },
+    {
+      "id": "exp05",
+      "status": "eliminated",
+      "script": "exp05_autokey_trans.py",
+      "result": "runs/exp05_results.json",
+      "summary": "Plaintext-autokey and ciphertext-autokey with primer lengths 1\u201312, bounded transpositions, null trims, both alphabets and Vigenere/Beaufort modes produced no crib-consistent candidate.",
+      "tested_configs": 12480,
+      "hits": 0,
+      "round_trip_tests": "passed"
+    },
+    {
+      "id": "exp06",
+      "status": "eliminated",
+      "script": "exp06_k3_double_rotation_sub.py",
+      "result": "runs/exp06_results.json",
+      "summary": "K3-inspired double 90-degree rotation compositions over exact 96/92-character rectangles, combined with bounded periodic substitution, produced no crib-consistent candidate.",
+      "tested_configs": 29184,
+      "hits": 0,
+      "round_trip_tests": "passed"
+    },
+    {
+      "id": "exp07",
+      "status": "eliminated",
+      "script": "exp07_progressive_key_trans.py",
+      "result": "runs/exp07_results.json",
+      "summary": "Linear and block-progressive key shifts with step 1\u201325, bounded transpositions, null trims, both alphabets, and Vigenere/Beaufort produced no crib-consistent holdout candidate.",
+      "tested_configs": 132000,
+      "hits": 0,
+      "round_trip_tests": "passed"
+    },
+    {
+      "id": "exp08",
+      "status": "eliminated",
+      "script": "exp08_keyed_columnar_sub.py",
+      "result": "runs/exp08_results.json",
+      "summary": "Keyed columnar transposition with exhaustive width-5 and width-6 permutations plus seven historical keyword orders at widths 7\u201311, combined with bounded periodic substitution, produced no crib-consistent candidate.",
+      "tested_configs": 243936,
+      "scope": {
+        "masks": [
+          "full_97",
+          "drop_first_96",
+          "drop_last_96"
+        ],
+        "width_5_permutations": 120,
+        "width_6_permutations": 720,
+        "historical_keywords": [
+          "KRYPTOS",
+          "SANBORN",
+          "SCHEIDT",
+          "ABSCISSA",
+          "NORTHEAST",
+          "PALIMPSEST",
+          "BERLINCLOCK"
+        ],
+        "alphabets": [
+          "STD",
+          "KRYPTOS"
+        ],
+        "modes": [
+          "vigenere",
+          "beaufort"
+        ],
+        "key_lengths": "1..12",
+        "layer_orders": [
+          "trans_outer",
+          "sub_outer"
+        ]
+      },
+      "hits": 0,
+      "round_trip_tests": "passed"
+    },
+    {
+      "id": "exp09",
+      "status": "eliminated",
+      "script": "exp09_two_alphabet_nonlinear.py",
+      "result": "runs/exp09_results.json",
+      "summary": "Two-alphabet nonlinear masking produced no K4 crib hits: neither the bounded quadratic index mask nor CT-feedback state switching survived the exact scan.",
+      "tested_configs": {
+        "nl_quad_effective": 1216800,
+        "nl_ct_switch": 32400,
+        "total": 1249200
+      },
+      "scope": {
+        "alphabet_pairs": 36,
+        "alphabets": [
+          "STD",
+          "KRYPTOS",
+          "PALIMPSEST",
+          "ABSCISSA",
+          "SANBORN",
+          "SCHEIDT"
+        ],
+        "quadratic": "a=1..25, b=0..25, c analytically determined mod 26",
+        "ct_switch": "predicates parity/half/vowel, key length 1..6, delta=1..25",
+        "modes": [
+          "vigenere",
+          "beaufort"
+        ]
+      },
+      "negative_control_20_shuffled": {
+        "nl_quad_hits": 0,
+        "nl_ct_switch_hits": 0
+      },
+      "hits": {
+        "nl_quad": 0,
+        "nl_ct_switch": 0
+      },
+      "round_trip_tests": "passed"
+    },
+    {
+      "id": "exp10",
+      "status": "eliminated",
+      "script": "exp10_digraphic_feistel_mod26.py",
+      "result": "runs/exp10_results.json",
+      "summary": "Fixed-parameter 2-step mod-26 digraphic Feistel/shear mixing over STD/KRYPTOS alphabet pairs (even and odd pair alignments) produced 0 hits on K4 and 0 hits across 20 shuffled controls.",
+      "tested_effective_configs": 3380000,
+      "negative_control_20_shuffled_hits": 0,
+      "hits": 0,
+      "code_sanity_round_trip": "passed"
+    },
+    {
+      "id": "exp11",
+      "status": "eliminated",
+      "script": "exp11_physical_grid_31col.py",
+      "result": "runs/exp11_results.json",
+      "summary": "Actual 31-column physical sculpture grid (right_aligned and left_aligned) with 36 bounded column, diagonal, and progressive row-shift routes plus L=1..12 STD/KRYPTOS Vigenere/Beaufort produced 0 hits on K4 and 0 hits across 20 shuffled controls.",
+      "tested_configs": 6912,
+      "negative_control_20_shuffled_hits": 0,
+      "hits": 0,
+      "code_sanity_round_trip": "passed"
+    },
+    {
+      "id": "exp12",
+      "status": "eliminated",
+      "script": "exp12_self_running_key.py",
+      "result": "runs/exp12_results.json",
+      "summary": "Self-referential running-key using K1-K3 plaintext and ciphertext (forward/reversed) across STD/KRYPTOS pairs produced 0 exact hits; best partial match (6/24) was below the 20-shuffled negative control ceiling (8/24).",
+      "tested_configs": 21008,
+      "negative_control_20_shuffled": {
+        "exact_hits": 0,
+        "max_partial_match": 8
+      },
+      "best_observed_partial": 6,
+      "hits": 0,
+      "code_sanity_round_trip": "passed"
+    },
+    {
+      "id": "exp13",
+      "status": "eliminated",
+      "script": "exp13_gromark_stream.py",
+      "result": "runs/exp13_results.json",
+      "summary": "5-digit Gromark (lagged-Fibonacci mod-10) stream cipher across all 100,000 primers, 26 base offsets, and 6 historical alphabet pairs produced 0 hits on K4; max cribs in a mod-10 arc (16/24) was below the 20-shuffled control ceiling (19/24).",
+      "tested_effective_configs": 31200000,
+      "k4_max_cribs_in_mod10_arc": 16,
+      "negative_control_20_shuffled": {
+        "hits": 0,
+        "max_cribs_in_mod10_arc": 19
+      },
+      "hits": 0,
+      "code_sanity_round_trip": "passed"
+    },
+    {
+      "id": "exp14",
+      "status": "eliminated",
+      "script": "exp14_chaocipher_dynamic.py",
+      "result": "runs/exp14_results.json",
+      "summary": "Standard Byrne Chaocipher across 4 historical base alphabets (16 ordered pairs) and all 26x26 starting rotations produced 0 exact hits on K4; best partial match (4/24) was below the 10-shuffled control ceiling (6/24).",
+      "tested_configs": 10816,
+      "negative_control_10_shuffled": {
+        "exact_hits": 0,
+        "max_partial_match": 6
+      },
+      "best_observed_partial": 4,
+      "hits": 0,
+      "code_sanity_round_trip": "passed"
+    },
+    {
+      "id": "exp15",
+      "status": "eliminated",
+      "script": "exp15_two_rotor_stepping.py",
+      "result": "runs/exp15_results.json",
+      "summary": "Reflectorless 2-rotor mechanical stepping machine across 4 historical rotor wirings (16 ordered pairs), all 26x26 initial positions, and all 26 notch positions produced 0 hits on K4 and 0 hits across 10 shuffled controls.",
+      "tested_configs": 281216,
+      "negative_control_10_shuffled_hits": 0,
+      "hits": 0,
+      "code_sanity_round_trip": "passed"
+    },
+    {
+      "id": "exp16",
+      "status": "eliminated",
+      "script": "exp16_interrupted_key_all_triggers.py",
+      "result": "runs/exp16_results.json",
+      "summary": "Causal CT-triggered interrupted-key polyalphabetic cipher (ct_reset, ct_skip, ct_hold) across all 26 trigger letters, 4 historical alphabets, and L=2..12 produced 0 hits on K4 and 0 hits across 20 shuffled controls.",
+      "tested_configs": 6864,
+      "negative_control_20_shuffled_hits": 0,
+      "hits": 0,
+      "code_sanity_round_trip": "passed"
+    },
+    {
+      "id": "exp17",
+      "status": "eliminated",
+      "script": "exp17_mod26_linear_recurrence.py",
+      "result": "runs/exp17_results.json",
+      "summary": "Mod-26 1-tap LCG and 2-tap linear recurrence keystream across 4 historical alphabets (16 ordered pairs) and all (a, b, c) parameters produced 0 hits on K4 and 0 hits across 20 shuffled controls.",
+      "tested_effective_configs": 561600,
+      "negative_control_20_shuffled_hits": 0,
+      "hits": 0,
+      "code_sanity_round_trip": "passed"
+    },
+    {
+      "id": "exp18",
+      "status": "forensic_note",
+      "script": "exp18_beaufort_keystream_forensics.py",
+      "result": "runs/exp18_beaufort_forensics.json",
+      "summary": "Targeted forensics on the 24-char STD_beaufort keystream (JLJODEGKUKKKL | OCGGBGOKTRU). Zero conflict-free periods for L<=52 (best ratio p=0.4329). Elevated internal IoC (0.0797, p=0.0042) and small circular step (4.545, p=0.0081) are driven by the KKK/G clustering and subject to post-hoc selection bias.",
+      "ioc": 0.0797,
+      "mean_circular_step": 4.545,
+      "min_circular_arc": 19,
+      "best_period_ratio": 0.3,
+      "zero_conflict_periods_le52": 0
+    },
+    {
+      "id": "exp19",
+      "status": "eliminated",
+      "script": "exp19_outer_route_transposition.py",
+      "result": "runs/exp19_results.json",
+      "summary": "Outer geometric/route transpositions (rail fence 2..15 and 7 grid routes for widths 3..25, both directions, 324 unique permutations) paired with inner STD/KRYPTOS Vigenere/Beaufort (L=2..12) produced 0 hits on K4 and 0 hits across 20 shuffled controls.",
+      "unique_permutations": 324,
+      "tested_configs": 14256,
+      "negative_control_20_shuffled_hits": 0,
+      "hits": 0,
+      "code_sanity_round_trip": "passed"
+    },
+    {
+      "id": "exp20",
+      "status": "eliminated",
+      "script": "exp20_bifid_masking.py",
+      "result": "runs/exp20_results.json",
+      "summary": "25+1 passthrough Bifid (omit J/W/X/Q/Z, P=2..30) and inner 5x5 Bifid + outer Vigenere/Beaufort (Caesar 0..25 + 9 historical keywords) produced 0 hits on K4 and 0 hits across 20 shuffled controls.",
+      "tested_configs": 21750,
+      "negative_control_20_shuffled_hits": 0,
+      "hits": 0,
+      "code_sanity_round_trip": "passed"
+    },
+    {
+      "id": "exp21",
+      "status": "eliminated",
+      "script": "exp21_w_null_and_segmentation.py",
+      "result": "runs/exp21_results.json",
+      "summary": "W-stripped 92-char (4x23 / 23x4) direct & geometric route transpositions + polyalphabetic (L=2..15) and W-delimited segment offset models produced 0 hits on K4 and 0 hits across 20 shuffled controls.",
+      "routes_92_count": 18,
+      "tested_configs": 1992,
+      "negative_control_20_shuffled_hits": 0,
+      "hits": 0,
+      "code_sanity_round_trip": "passed"
+    },
+    {
+      "id": "exp22",
+      "status": "eliminated",
+      "script": "exp22_berlin_clock_keying.py",
+      "result": "runs/exp22_results.json",
+      "summary": "Berlin Clock (Mengenlehreuhr) clock-state running masks (lamp_sum & hm_sum across all 1440 start minutes, dt in {1,5,15,60}, L=1..8) and block-progressive shifts (B in {4,5,11,24}, step 1..25, L=2..12) produced 0 hits on K4 and 0 hits across 20 shuffled controls.",
+      "tested_configs": 373040,
+      "negative_control_20_shuffled_hits": 0,
+      "hits": 0,
+      "code_sanity": "passed"
+    }
+  ]
+}

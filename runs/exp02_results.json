@@ -1,0 +1,11 @@
+{
+  "round_trip_passed": true,
+  "variant_1_key_reset_hits": [],
+  "variant_2_progressive_shift_hits": [],
+  "variant_3_seg_perm_global_sub_hits": [],
+  "tested_configs": {
+    "v1": 48,
+    "v2": 2400,
+    "v3": 288
+  }
+}

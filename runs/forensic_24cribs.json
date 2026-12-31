@@ -1,0 +1,418 @@
+{
+  "self_encryptions": [
+    {
+      "pos": 32,
+      "char": "S"
+    },
+    {
+      "pos": 73,
+      "char": "K"
+    }
+  ],
+  "random_baseline_unique_24": {
+    "mean": 15.82,
+    "min": 11,
+    "max": 20
+  },
+  "analyses": {
+    "STD_vigenere": {
+      "shift_letters": "BLZCDCYYGCKAZMUYKLGKORNA",
+      "shift_nums": [
+        1,
+        11,
+        25,
+        2,
+        3,
+        2,
+        24,
+        24,
+        6,
+        2,
+        10,
+        0,
+        25,
+        12,
+        20,
+        24,
+        10,
+        11,
+        6,
+        10,
+        14,
+        17,
+        13,
+        0
+      ],
+      "unique_shifts": 14,
+      "top_shifts": [
+        {
+          "val": 2,
+          "letter": "C",
+          "count": 3
+        },
+        {
+          "val": 24,
+          "letter": "Y",
+          "count": 3
+        },
+        {
+          "val": 10,
+          "letter": "K",
+          "count": 3
+        },
+        {
+          "val": 11,
+          "letter": "L",
+          "count": 2
+        },
+        {
+          "val": 25,
+          "letter": "Z",
+          "count": 2
+        }
+      ],
+      "notable_lags_ge2": [
+        {
+          "lag": 38,
+          "matches": 2,
+          "pairs": 9
+        }
+      ],
+      "deltas_crib_a": [
+        10,
+        14,
+        3,
+        1,
+        25,
+        22,
+        0,
+        8,
+        22,
+        8,
+        16,
+        25
+      ],
+      "deltas_crib_b": [
+        8,
+        4,
+        12,
+        1,
+        21,
+        4,
+        4,
+        3,
+        22,
+        13
+      ],
+      "unique_deltas": 13
+    },
+    "STD_beaufort": {
+      "shift_letters": "JLJODEGKUKKKLOCGGBGOKTRU",
+      "shift_nums": [
+        9,
+        11,
+        9,
+        14,
+        3,
+        4,
+        6,
+        10,
+        20,
+        10,
+        10,
+        10,
+        11,
+        14,
+        2,
+        6,
+        6,
+        1,
+        6,
+        14,
+        10,
+        19,
+        17,
+        20
+      ],
+      "unique_shifts": 12,
+      "top_shifts": [
+        {
+          "val": 10,
+          "letter": "K",
+          "count": 5
+        },
+        {
+          "val": 6,
+          "letter": "G",
+          "count": 4
+        },
+        {
+          "val": 14,
+          "letter": "O",
+          "count": 3
+        },
+        {
+          "val": 9,
+          "letter": "J",
+          "count": 2
+        },
+        {
+          "val": 11,
+          "letter": "L",
+          "count": 2
+        }
+      ],
+      "notable_lags_ge2": [
+        {
+          "lag": 1,
+          "matches": 3,
+          "pairs": 22
+        },
+        {
+          "lag": 2,
+          "matches": 4,
+          "pairs": 20
+        },
+        {
+          "lag": 3,
+          "matches": 2,
+          "pairs": 18
+        },
+        {
+          "lag": 38,
+          "matches": 2,
+          "pairs": 9
+        },
+        {
+          "lag": 39,
+          "matches": 3,
+          "pairs": 10
+        }
+      ],
+      "deltas_crib_a": [
+        2,
+        24,
+        5,
+        15,
+        1,
+        2,
+        4,
+        10,
+        16,
+        0,
+        0,
+        1
+      ],
+      "deltas_crib_b": [
+        14,
+        4,
+        0,
+        21,
+        5,
+        8,
+        22,
+        9,
+        24,
+        3
+      ],
+      "unique_deltas": 15
+    },
+    "KRYPTOS_vigenere": {
+      "shift_letters": "RDUMRIYWOYNKYELYOIECBAQK",
+      "shift_nums": [
+        1,
+        10,
+        21,
+        18,
+        1,
+        15,
+        2,
+        23,
+        5,
+        2,
+        19,
+        0,
+        2,
+        11,
+        17,
+        2,
+        5,
+        15,
+        11,
+        9,
+        8,
+        7,
+        20,
+        0
+      ],
+      "unique_shifts": 16,
+      "top_shifts": [
+        {
+          "val": 2,
+          "letter": "Y",
+          "count": 4
+        },
+        {
+          "val": 1,
+          "letter": "R",
+          "count": 2
+        },
+        {
+          "val": 15,
+          "letter": "I",
+          "count": 2
+        },
+        {
+          "val": 5,
+          "letter": "O",
+          "count": 2
+        },
+        {
+          "val": 0,
+          "letter": "K",
+          "count": 2
+        }
+      ],
+      "notable_lags_ge2": [
+        {
+          "lag": 3,
+          "matches": 2,
+          "pairs": 18
+        },
+        {
+          "lag": 41,
+          "matches": 2,
+          "pairs": 11
+        }
+      ],
+      "deltas_crib_a": [
+        9,
+        11,
+        23,
+        9,
+        14,
+        13,
+        21,
+        8,
+        23,
+        17,
+        7,
+        2
+      ],
+      "deltas_crib_b": [
+        6,
+        11,
+        3,
+        10,
+        22,
+        24,
+        25,
+        25,
+        13,
+        6
+      ],
+      "unique_deltas": 16
+    },
+    "KRYPTOS_beaufort": {
+      "shift_letters": "WXAKGZTOAXAFDRGTGNWRJLFK",
+      "shift_nums": [
+        23,
+        24,
+        7,
+        0,
+        13,
+        25,
+        4,
+        5,
+        7,
+        24,
+        7,
+        12,
+        10,
+        1,
+        13,
+        4,
+        13,
+        19,
+        23,
+        1,
+        16,
+        17,
+        12,
+        0
+      ],
+      "unique_shifts": 14,
+      "top_shifts": [
+        {
+          "val": 7,
+          "letter": "A",
+          "count": 3
+        },
+        {
+          "val": 13,
+          "letter": "G",
+          "count": 3
+        },
+        {
+          "val": 23,
+          "letter": "W",
+          "count": 2
+        },
+        {
+          "val": 24,
+          "letter": "X",
+          "count": 2
+        },
+        {
+          "val": 0,
+          "letter": "K",
+          "count": 2
+        }
+      ],
+      "notable_lags_ge2": [
+        {
+          "lag": 2,
+          "matches": 2,
+          "pairs": 20
+        },
+        {
+          "lag": 6,
+          "matches": 2,
+          "pairs": 12
+        },
+        {
+          "lag": 8,
+          "matches": 2,
+          "pairs": 8
+        }
+      ],
+      "deltas_crib_a": [
+        1,
+        9,
+        19,
+        13,
+        12,
+        5,
+        1,
+        2,
+        17,
+        9,
+        5,
+        24
+      ],
+      "deltas_crib_b": [
+        12,
+        17,
+        9,
+        6,
+        4,
+        4,
+        15,
+        1,
+        21,
+        14
+      ],
+      "unique_deltas": 14
+    }
+  }
+}

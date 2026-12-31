@@ -1,0 +1,99 @@
+{
+  "experiment": "exp01",
+  "cipher_len": 97,
+  "cribs": [
+    [
+      21,
+      "EASTNORTHEAST"
+    ],
+    [
+      63,
+      "BERLINCLOCK"
+    ]
+  ],
+  "rows": [],
+  "rejected": [
+    {
+      "mask": "w-neighbors",
+      "period": null,
+      "reason": "deletes_known_crib",
+      "cribs": [
+        "EASTNORTHEAST",
+        "BERLINCLOCK"
+      ]
+    },
+    {
+      "mask": "periodic",
+      "period": 5,
+      "reason": "deletes_known_crib",
+      "cribs": [
+        "EASTNORTHEAST",
+        "BERLINCLOCK"
+      ]
+    },
+    {
+      "mask": "periodic",
+      "period": 6,
+      "reason": "deletes_known_crib",
+      "cribs": [
+        "EASTNORTHEAST",
+        "BERLINCLOCK"
+      ]
+    },
+    {
+      "mask": "periodic",
+      "period": 7,
+      "reason": "deletes_known_crib",
+      "cribs": [
+        "EASTNORTHEAST",
+        "BERLINCLOCK"
+      ]
+    },
+    {
+      "mask": "periodic",
+      "period": 8,
+      "reason": "deletes_known_crib",
+      "cribs": [
+        "EASTNORTHEAST",
+        "BERLINCLOCK"
+      ]
+    },
+    {
+      "mask": "periodic",
+      "period": 9,
+      "reason": "deletes_known_crib",
+      "cribs": [
+        "EASTNORTHEAST",
+        "BERLINCLOCK"
+      ]
+    },
+    {
+      "mask": "periodic",
+      "period": 10,
+      "reason": "deletes_known_crib",
+      "cribs": [
+        "EASTNORTHEAST",
+        "BERLINCLOCK"
+      ]
+    },
+    {
+      "mask": "periodic",
+      "period": 11,
+      "reason": "deletes_known_crib",
+      "cribs": [
+        "EASTNORTHEAST",
+        "BERLINCLOCK"
+      ]
+    },
+    {
+      "mask": "periodic",
+      "period": 12,
+      "reason": "deletes_known_crib",
+      "cribs": [
+        "EASTNORTHEAST",
+        "BERLINCLOCK"
+      ]
+    }
+  ],
+  "note": "Synthetic round-trip belongs in unit tests; these rows are K4 falsification scores."
+}
